@@ -4,9 +4,9 @@
 cask "clawtab-desktop" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.0"
-  sha256 arm:   "c01f18a779a91487dba29d04335d077bd0a8ea352a39f2aa2776c9cba7e726c7",
-         intel: "89cdcf5557abf843659e213bb8c9adc390402fcac4280c192f35b164420fe0e8"
+  version "0.7.1"
+  sha256 arm:   "864eab7f287d337d0f4fbc94be1d6bb7ce62c21052dd52d656e10e06e2518c4e",
+         intel: "8b6d3bf45f2ba84b7133938d5a80d7d7046d89d2eadcdef6c84f9244976f758a"
 
   url "https://github.com/tonisives/clawtab/releases/download/v#{version}/clawtab_#{arch}.dmg"
   name "ClawTab Desktop"
