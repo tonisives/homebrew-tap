@@ -4,9 +4,9 @@
 cask "bmux" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.15"
-  sha256 arm:   "f87446bfb439bb5028a640da77806dadb4aa56f6896469cc70590aca044c343e",
-         intel: "471abc1330c5569f71dbd53bb1a34f2c621a74fdd29cfc938a6605ab40c3d9b9"
+  version "0.1.16"
+  sha256 arm:   "846bc42f72fc9f564647cbf7a0c73998ec647b1ccb83c26f7feef3bcba34e9c1",
+         intel: "8cac08d67de26bae11b2f3ed0c65fe5054a5e1519c607292b9eb3d29f52fb807"
 
   url "https://github.com/tonisives/bmux/releases/download/v#{version}/bmux-#{version}-#{arch}.dmg"
   name "bmux"
