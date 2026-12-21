@@ -4,9 +4,9 @@
 cask "ovim" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.0"
-  sha256 arm:   "5aa0a9d1a2c2c5d5ead89d5179480b3ce5023843eed4e71ccf508d2a7036272d",
-         intel: "bac1f3e8b666e4de1b114ddf2899f6177fdc6a827db3f18b6c07ae2dc5c4792d"
+  version "0.3.0"
+  sha256 arm:   "ddbaa404a7b43cc5a2d6cfdcf9c731087315b9993cee1ff652e4b7f2de3b722f",
+         intel: "a8c0f137aaa0ed5ee4cce2a98e02e9d9d90ad7bee42a812b2708220596408cd0"
 
   url "https://github.com/tonisives/ovim/releases/download/v#{version}/ovim_#{arch}.dmg"
   name "ovim"
