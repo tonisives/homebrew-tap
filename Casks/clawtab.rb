@@ -4,9 +4,9 @@
 cask "clawtab" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.5"
-  sha256 arm:   "cb0bbee41f2c443d3ed19bbaf36d065cb1552e5c6a02f889260f6a77f4ee3395",
-         intel: "9f5a15e20fae7504e7c7d0f1ea4743a88426bb0a80a331ede9c7b898b69315ba"
+  version "0.7.6"
+  sha256 arm:   "e95cf6f993ba47a41f410df2029ba4ae0f89d3860a718ba506b3241ef6454a39",
+         intel: "387a8b23101ceb7389a20aee93f95aaef5d3fece9976742e2db1dea2d0cec0b5"
 
   url "https://github.com/tonisives/clawtab/releases/download/v#{version}/clawtab-macos-#{arch}.tar.gz"
   name "ClawTab"
